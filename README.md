@@ -13,7 +13,7 @@ A standalone numerical integration tool for one-dimensional real-valued function
 PENNI is a standalone numerical integration tool for one-dimensional real-valued functions based on feedforward, fully connected multilayer perceptron (MLP) neural networks. It is released under the Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0) license.
 
 ### System Requirements
-Linux x86_64
+- Linux x86_64
 
 ### How to run
 ```bash
