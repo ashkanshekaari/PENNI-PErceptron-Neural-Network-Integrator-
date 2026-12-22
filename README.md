@@ -2,7 +2,7 @@
 
 A standalone numerical integration tool for one-dimensional real-valued functions based on feedforward, fully connected multilayer perceptron (MLP) neural networks.
 
-[![](.svg)]()
+[![https://doi.org/10.5281/zenodo.25537092](https://doi.org/10.5281/zenodo.25537092.svg)](https://doi.org/10.5281/zenodo.25537092)
 
 **Version:** 1.0.0  
 **Developer:** Ashkan Shekaari  
